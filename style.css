@@ -27,3 +27,21 @@ main:has(.startup-shell){padding-top:24px}.startup-heading{margin-bottom:12px}.s
 @font-face{font-family:Rakkas;src:url('assets/Rakkas-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}.brand-name,.wordmark{font-family:Rakkas,Georgia,serif;font-weight:400}.hero-sign .wordmark{font-size:54px}.brand-name{font-size:33px}.lettering-direction .wordmark{font-size:49px}
 
 [data-journey-service][aria-pressed="true"]{background:#19364a;color:white;border-color:#19364a}
+
+
+/* Hanout — Barre de sauvegarde visible sur chaque page */
+.progress-dock{position:sticky;top:0;z-index:35;display:flex;justify-content:flex-end;padding:9px 4vw;background:rgba(251,244,229,.97);border-bottom:1px solid #dac9a9;box-shadow:0 3px 14px #19364a16;backdrop-filter:blur(10px)}
+.progress-dock-inner{display:flex;align-items:center;justify-content:flex-end;gap:17px;padding:8px 10px 8px 16px;border:1px solid #d5bb87;border-radius:15px;background:#fffdf7;box-shadow:0 2px 5px #19364a0c}
+.progress-dock-title{display:flex;flex-direction:column;line-height:1.25;white-space:nowrap}
+.progress-dock-title strong{font-size:15px;color:#19364a}
+.progress-dock-title small{font-size:11px;color:#586674;margin-top:3px}
+.progress-dock-actions{display:flex;align-items:center;gap:8px}
+.save-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 15px;border:2px solid;border-radius:11px;font-size:14px;font-weight:800;line-height:1.2;white-space:nowrap;box-shadow:0 2px 0 #19364a14;transition:filter .15s,transform .15s}
+.save-action:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.save-action--export{color:white;background:#19364a;border-color:#19364a}
+.save-action--import{color:#19364a;background:#f1d57f;border-color:#b18b34}
+.progress-dock .save-short{display:none}
+@media(max-width:970px){.progress-dock-inner{gap:10px}.progress-dock-title small{display:none}.save-action{font-size:13px;padding:9px 11px}}
+@media(max-width:680px){.progress-dock{padding:7px 3vw}.progress-dock-inner{width:100%;justify-content:space-between;gap:7px;padding:6px 8px}.progress-dock-title strong{font-size:13px}.progress-dock-actions{gap:6px}.progress-dock .save-long{display:none}.progress-dock .save-short{display:inline}.save-action{min-height:42px;font-size:12px;padding:9px 10px;gap:5px}}
+@media(max-width:350px){.progress-dock-title{display:none}.progress-dock-actions{width:100%;justify-content:space-between}.save-action{flex:1}}
+@media print{.progress-dock{display:none!important}}
