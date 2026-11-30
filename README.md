@@ -53,3 +53,7 @@ Accueil : « tenues professionnelles du lycée », lettrage réduit et slogan «
 ## Consultation et démonstration
 Mon parcours permet de consulter les quatre séances et leurs seize étapes sans choisir de profil. Le sélecteur de service présente les cinq parcours.
 A. Miri et A. Zeboudj disposent chacun de cinq carnets de démonstration, enregistrés localement par service. Le choix d’un profil n’accorde aucun droit supplémentaire dans Google Drive ou Google Forms.
+
+
+## Version 2 — Missions guidées (30 novembre 2026)
+Accueil par prénom, tableau de bord des cinq services, missions regroupées par livrable, action par action, aide progressive et reprise du carnet. Les quatre séances et les 16 identifiants par service sont conservés. Les champs et carnets JSON antérieurs restent utilisables. Le stockage de production reste `le-hanout-v1` ; la prévisualisation isolée reste sur sa branche dédiée. Les cases expriment un avancement déclaré, non une validation de compétence. Le dépôt des fichiers dans Drive reste manuel. Contrôles sur carnets fictifs et rendu simulé ; vérifier les accès externes et l’affichage sur les postes du lycée.
