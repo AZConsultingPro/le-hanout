@@ -57,3 +57,8 @@ A. Miri et A. Zeboudj disposent chacun de cinq carnets de démonstration, enregi
 
 ## Version 2 — Missions guidées (30 novembre 2026)
 Accueil par prénom, tableau de bord des cinq services, missions regroupées par livrable, action par action, aide progressive et reprise du carnet. Les quatre séances et les 16 identifiants par service sont conservés. Les champs et carnets JSON antérieurs restent utilisables. Le stockage de production reste `le-hanout-v1` ; la prévisualisation isolée reste sur sa branche dédiée. Les cases expriment un avancement déclaré, non une validation de compétence. Le dépôt des fichiers dans Drive reste manuel. Contrôles sur carnets fictifs et rendu simulé ; vérifier les accès externes et l’affichage sur les postes du lycée.
+
+## Préparer le conseil d’administration et discuter de L’Aziza
+Depuis l’accueil : **Préparer le CA**, puis le nom du pôle sous **Choisir mon pôle**. Accès sans profil. Les routes sont `#preparer-ca` et `#pourquoi-aziza`. Les exemples se déplient après un premier essai. La projection propose une carte par prise de parole.
+
+**Mise à jour par l’équipe :** modifier `conseil-reglages.js` sur la branche publiée. Dans `demande`, reprendre la formulation confirmée, puis passer `demandeConfirmee` à `true`. Dans `association`, préciser les fonctions seulement après accord. Dans `echeances`, actualiser les trois jalons du service concerné. Les intitulés des preuves viennent des cahiers des charges de l’application. Si l’objet de la demande change, actualiser aussi `motsDemande` dans le même fichier pour la dernière carte projetée. Après modification, incrémenter le suffixe de version du fichier concerné dans index.html pour actualiser les caches.
